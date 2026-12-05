@@ -5,22 +5,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>InterviewAI — Intelligent Interview Simulator</title>
+    <meta name="description" content="AI-Powered Interview Coach by Saima Safdar. Practice technical interviews with AI-assisted feedback and voice interaction.">
+    <title>InterviewAI | AI-Powered Interview Coach</title>
     <link rel="stylesheet" href="{% static 'interviews/css/app.css' %}">
 </head>
 <body class="landing-page">
+
     <header class="topbar">
         <a class="brand" href="/">
             <span class="brand-icon">✳</span>
             <span>Interview<span class="accent">AI</span></span>
         </a>
-        <span class="system-status"><span class="status-dot"></span> AI SYSTEM READY</span>
+        <span class="system-status">
+            <span class="status-dot"></span> AI SYSTEM READY
+        </span>
     </header>
 
     <main class="hero">
         <section class="hero-copy">
-            <div class="eyebrow"><span>✦</span> YOUR NEXT-LEVEL INTERVIEW EXPERIENCE</div>
-            <h1>Meet your future.<br>One interview <span class="gradient-text">at a time.</span></h1>
+            <div class="eyebrow">
+                <span>✦</span> YOUR NEXT-LEVEL INTERVIEW EXPERIENCE
+            </div>
+
+            <h1>
+                Meet your future.<br>
+                One interview <span class="gradient-text">at a time.</span>
+            </h1>
+
             <p class="hero-description">
                 Practice real-world technical interviews with an intelligent
                 interviewer. Speak naturally, demonstrate your skills, and
@@ -31,14 +42,22 @@
                 <a href="{% url 'interviews:start_interview' %}" class="primary-button">
                     Start an interview <span>↗</span>
                 </a>
-                <a href="#experience" class="secondary-button">Explore the experience</a>
+
+                <a href="#experience" class="secondary-button">
+                    Explore the experience
+                </a>
             </div>
 
             <div class="trust-row">
                 <div class="avatar-stack">
-                    <span>AI</span><span>ML</span><span>DEV</span>
+                    <span>AI</span>
+                    <span>ML</span>
+                    <span>DEV</span>
                 </div>
-                <p>Practice at your pace.<br><strong>Improve with every answer.</strong></p>
+                <p>
+                    Practice at your pace.<br>
+                    <strong>Improve with every answer.</strong>
+                </p>
             </div>
         </section>
 
@@ -50,12 +69,15 @@
 
             <div class="holo-card">
                 <div class="holo-card-top">
-                    <span><span class="status-dot"></span> INTERVIEWER ONLINE</span>
+                    <span>
+                        <span class="status-dot"></span> INTERVIEWER ONLINE
+                    </span>
                     <span>AI / 01</span>
                 </div>
 
                 <div class="hologram" id="heroAvatar">
                     <div class="holo-ring ring-back"></div>
+
                     <div class="holo-head">
                         <div class="head-shine"></div>
                         <div class="head-side"></div>
@@ -66,6 +88,7 @@
                         <div class="neck"></div>
                         <div class="shoulders"></div>
                     </div>
+
                     <div class="scan-line"></div>
                     <div class="holo-ring ring-front"></div>
                 </div>
@@ -80,6 +103,7 @@
                     <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
                     <i></i><i></i><i></i><i></i><i></i><i></i>
                 </div>
+
                 <div class="holo-footer">
                     <span>● NEURAL INTERFACE</span>
                     <span>VOICE ENABLED</span>
@@ -88,11 +112,18 @@
 
             <div class="floating-chip chip-top">
                 <span class="chip-icon">◉</span>
-                <span><strong>Voice interaction</strong><small>Speak naturally</small></span>
+                <span>
+                    <strong>Voice interaction</strong>
+                    <small>Speak naturally</small>
+                </span>
             </div>
+
             <div class="floating-chip chip-bottom">
                 <span class="chip-icon">⌁</span>
-                <span><strong>Adaptive questions</strong><small>Built around your skills</small></span>
+                <span>
+                    <strong>Adaptive questions</strong>
+                    <small>Built around your skills</small>
+                </span>
             </div>
         </section>
     </main>
@@ -100,21 +131,32 @@
     <section class="feature-strip">
         <article>
             <span class="feature-icon">⌁</span>
-            <div><h3>Voice-first practice</h3><p>Answer interview questions out loud.</p></div>
+            <div>
+                <h3>Voice-first practice</h3>
+                <p>Answer interview questions out loud.</p>
+            </div>
         </article>
+
         <article>
             <span class="feature-icon">◎</span>
-            <div><h3>Adaptive interviews</h3><p>Questions selected by your interview engine.</p></div>
+            <div>
+                <h3>Adaptive interviews</h3>
+                <p>Questions selected by your interview engine.</p>
+            </div>
         </article>
+
         <article>
             <span class="feature-icon">↗</span>
-            <div><h3>Actionable feedback</h3><p>Review your performance after the interview.</p></div>
+            <div>
+                <h3>Actionable feedback</h3>
+                <p>Review your performance after the interview.</p>
+            </div>
         </article>
     </section>
 
     <footer class="site-footer">
         <span>INTERVIEWAI © 2026</span>
-        <span>BUILT FOR YOUR NEXT OPPORTUNITY</span>
+        <span>Customized & Maintained by Saima Safdar</span>
     </footer>
 
     <script src="{% static 'interviews/js/app.js' %}"></script>
