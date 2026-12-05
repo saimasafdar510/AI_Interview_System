@@ -2,13 +2,9 @@
 
 An AI and Machine Learning Based Voice Interview Practice System built with Python and Django.
 
-This project provides a web-based environment where candidates can practice technical interviews, answer questions, and receive structured feedback based on their responses.
-
 ## Project Overview
 
-The AI Interview System aims to make technical interview preparation easier through an interactive interview simulation platform.
-
-Users can practice technical questions, complete interview sessions, and review their assessment results.
+AI Interview System is a web-based platform designed to help candidates prepare for technical interviews through interactive interview simulations, answer evaluation, and structured feedback.
 
 ## Features
 
@@ -19,8 +15,9 @@ Users can practice technical questions, complete interview sessions, and review 
 - Answer submission and evaluation
 - Structured feedback and final assessment
 - Experimental Machine Learning answer classifier
-- Browser-based speech recognition and synthesis components
+- Browser-based speech recognition and synthesis
 - Experimental speaker verification
+- Voice enrollment before interviews
 
 ## Technology Stack
 
@@ -33,7 +30,8 @@ Users can practice technical questions, complete interview sessions, and review 
 | TF-IDF | Text feature extraction |
 | Logistic Regression | Answer classification |
 | SpeechBrain | Experimental speaker verification |
-| HTML, CSS | Frontend |
+| HTML | Web page structure |
+| CSS | Frontend styling |
 | JavaScript | Browser interaction |
 | JSON | Question bank |
 | uv | Dependency management |
@@ -57,45 +55,43 @@ It classifies answers into three categories:
 
 ## Installation
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/saimasafdar510/AI_Interview_System.git
 ```
 
-### 2. Open project folder
+### 2. Open the Project Folder
 
 ```bash
 cd AI_Interview_System
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 uv sync
 ```
 
-### 4. Apply migrations
+### 4. Apply Database Migrations
 
 ```bash
 uv run python manage.py migrate
 ```
 
-### 5. Run the server
+### 5. Start the Development Server
 
 ```bash
 uv run python manage.py runserver
 ```
 
-Open your browser:
+Open the application in your browser:
 
-```text
-http://127.0.0.1:8000/
-```
+`http://127.0.0.1:8000/`
 
 ## Project Status
 
-This project is currently under development. Machine Learning classification and voice-related features are experimental and require further testing and improvement.
+The project is under development. Machine Learning classification and voice-related features are experimental and require further testing and improvement.
 
 ## Future Improvements
 
@@ -103,15 +99,15 @@ This project is currently under development. Machine Learning classification and
 - Enhance interview feedback and evaluation.
 - Improve voice interaction and speech processing.
 - Expand technical question categories.
-- Improve user interface and experience.
+- Improve user interface and user experience.
 - Add detailed performance analytics.
 
-## Developer
+## Developer & Project Credits
 
-**Saima Safdar**
+**Developed, Customized & Maintained by Saima Safdar**
 
 GitHub: [@saimasafdar510](https://github.com/saimasafdar510)
 
 ---
 
-Developed as an academic Final Year Project (FYP).
+Academic Final Year Project (FYP).
